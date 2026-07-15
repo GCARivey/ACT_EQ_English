@@ -1119,7 +1119,7 @@ namespace ACT_Plugin
 			"points of damage", "damage by", "has taken", "but ",
 			"healed", "mend your wounds", "rune for", "have entered",
 			"slain", "magical skin absorbs", "resisted", "died", "attention",
-			"hit by non-melee"
+			"hit by non-melee", "non-melee damage"
 		};
 
 		private void OnBeforeLogLineRead(bool isImport, LogLineEventArgs ev)
